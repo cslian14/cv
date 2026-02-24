@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ian Casul | Curriculum Vitae</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+    --bg1:#0f172a;
+    --bg2:#1e293b;
+    --accent1:#3b82f6;
+    --accent2:#9333ea;
+    --card:rgba(255,255,255,0.06);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,var(--bg1),var(--bg2));
+    color:white;
+}
+
+/* NAV */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 60px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:var(--accent1);
+}
+
+/* HEADER */
+.header{
+    text-align:center;
+    padding:40px 20px;
+}
+
+.profile-img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid var(--accent1);
+    margin-bottom:15px;
+    animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0)}
+    50%{transform:translateY(-8px)}
+}
+
+.name{
+    font-size:34px;
+    font-weight:bold;
+    background:linear-gradient(to right,var(--accent1),var(--accent2));
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.position{
+    margin-top:8px;
+    color:#cbd5e1;
+}
+
+/* LAYOUT */
+.container{
+    max-width:1100px;
+    margin:40px auto;
+    padding:20px;
+    display:grid;
+    grid-template-columns: 2fr 1fr;
+    gap:30px;
+}
+
+/* CARD */
+.card{
+    background:var(--card);
+    padding:25px;
+    border-radius:15px;
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+    margin-bottom:30px; /* 👈 add this */
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+h2{
+    margin-bottom:15px;
+    color:var(--accent1);
+}
+
+h3{
+    margin-top:15px;
+}
+
+.date{
+    font-size:14px;
+    color:#94a3b8;
+    margin-bottom:8px;
+}
+
+ul{
+    padding-left:20px;
+    margin-top:8px;
+}
+
+li{
+    margin-bottom:6px;
+}
+
+/* SKILLS */
+.skill{
+    margin-bottom:15px;
+}
+
+.skill-name{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:5px;
+}
+
+.bar{
+    height:8px;
+    background:#1e293b;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.fill{
+    height:100%;
+    width:0;
+    background:linear-gradient(to right,var(--accent1),var(--accent2));
+    border-radius:10px;
+    transition:width 2s ease;
+}
+
+.job{
+    margin-bottom:30px;
+}
+
+.job-title{
+    font-weight:600;
+    font-size:20px;
+    margin-top:15px;
+    color:#3b82f6; 
+}
+
+.company{
+    font-size:15px;              /* Bigger than date */
+    font-weight:700;
+    margin-top:5px;
+}
+
+.date{
+    font-size:14px;
+    color:#94a3b8;
+    margin-bottom:10px;
+}
+
+/* Card Container */
+.social-card {
+    width: 320px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Title */
+.social-card h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Each social row */
+.social-item {
+    margin: 15px 0;
+}
+
+/* Link styling */
+.social-item a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    padding: 10px;
+    border-radius: 10px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover effect */
+.social-item a:hover {
+    background: blue;
+    transform: translateY(-3px);
+}
+
+/* Icon */
+.social-icon {
+    width: 35px;
+    height: 35px;
+    transition: transform 0.2s ease;
+}
+
+.social-item a:hover .social-icon {
+    transform: scale(1.1);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .container{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div><strong>IAN CASUL</strong></div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cv.html">Curriculum Vitae</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+    </ul>
+</nav>
+
+<div class="header">
+    <img src="images/profile.jpg" class="profile-img" alt="Profile Picture">
+    <div class="name">IAN JEOFFREY CASUL</div>
+    <div class="position">Data Analyst | Software Developer</div>
+</div>
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+    <div>
+
+        <div class="card">
+    <h2>Professional Experience</h2>
+
+    <div class="job">
+        <div class="job-title">Data Analyst</div>
+        <div class="company">Nexusstride Solutions Inc.</div>
+        <div class="date">January 2026 – Present</div>
+        <ul>
+            <li>Prepared and distributed hourly reports on agents’ rankings and collections.</li>
+            <li>Exported and filtered system data using Excel for accurate reporting.</li>
+            <li>Delivered structured reports to executives and team leaders for decision-making.</li>
+        </ul>
+    </div>
+
+    <div class="job">
+        <div class="job-title">Data Analyst</div>
+        <div class="company">Exodia Services Inc.</div>
+        <div class="date">July 2025 – December 2025</div>
+        <ul>
+            <li>Analyzed campaign metrics including open rates and conversions.</li>
+            <li>Generated qualified leads from customer data.</li>
+        </ul>
+    </div>
+
+    <div class="job">
+        <div class="job-title">Software Developer Intern</div>
+        <div class="company">Cerenimbus Inc.</div>
+        <div class="date">January 2025 – April 2025</div>
+        <ul>
+            <li>Developed and tested APIs using Postman.</li>
+            <li>Managed deployment using FileZilla.</li>
+        </ul>
+    </div>
+</div>
+	<br />
+        <div class="card">
+            <h2>Education</h2>
+            <h3>BS in Information Technology</h3>
+            <div class="date">2021 - 2025</div>
+            <p>University of Cebu - Lapulapu and Mandaue</p>
+
+            <h3>STEM - Senior High School</h3>
+            <div class="date">2019 - 2021</div>
+            <p>Cordova Catholic Cooperative School</p>
+
+	    <h3>Junior High School</h3>
+            <div class="date">2015 - 2019</div>
+            <p>Cordova Catholic Cooperative School</p>
+
+	    <h3>Elementary School</h3>
+            <div class="date">2009 - 2015</div>
+            <p>Pilipog Elementary School</p>
+        </div>
+
+        <div class="card">
+            <h2>Seminars Attended</h2>
+            <ul>
+                <li>Database Programming using PHP</li>
+                <li>Azure Fundamentals for IT Professionals</li>
+                <li>AI: The Next Frontier in IT</li>
+                <li>Full Stack Development Bootcamp</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div>
+
+        <div class="card">
+            <h2>Contact</h2>
+            <p>📞 +63 9104125389</p>
+            <p>📧 casulian14@gmail.com</p>
+            <p>📍 Pilipog, Cordova, Cebu</p>
+        </div>
+       
+        <div class="card">
+            <h2>Skills</h2>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <span>Data Analysis</span>
+                </div>
+                <div class="bar"><div class="fill" data-width="90%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <span>Microsoft Excel</span>
+                </div>
+                <div class="bar"><div class="fill" data-width="85%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <span>Programming</span>
+                </div>
+                <div class="bar"><div class="fill" data-width="80%"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <span>Problem Solving</span>
+                </div>
+                <div class="bar"><div class="fill" data-width="88%"></div></div>
+            </div>
+
+        </div>
+
+<div class="card">
+    <h2>Connect With Me</h2>
+
+    <div class="social-item">
+        <a href="https://facebook.com/casul.ian" target="_blank">
+            <img src="images/fb.png" alt="Facebook" class="social-icon">
+            <span>Facebook</span>
+        </a>
+    </div>
+
+    <div class="social-item">
+        <a href="https://www.instagram.com/csl.ayjii" target="_blank">
+            <img src="images/instagram.png" alt="Instagram" class="social-icon">
+            <span>Instagram</span>
+        </a>
+    </div>
+
+    <div class="social-item">
+        <a href="https://github.com/cslian14" target="_blank">
+            <img src="images/github.png" alt="GitHub" class="social-icon">
+            <span>GitHub</span>
+        </a>
+    </div>
+
+    <div class="social-item">
+        <a href="https://www.linkedin.com/in/ian-jeoffrey-casul-724057353/" target="_blank">
+            <img src="images/linkedin.png" alt="LinkedIn" class="social-icon">
+            <span>LinkedIn</span>
+        </a>
+    </div>
+</div>
+
+    </div>
+
+</div>
+
+<script>
+window.addEventListener('load', () => {
+    const fills = document.querySelectorAll('.fill');
+    fills.forEach(fill => {
+        fill.style.width = fill.getAttribute('data-width');
+    });
+});
+</script>
+
+</body>
+</html>

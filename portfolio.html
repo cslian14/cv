@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ian Casul | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+    --bg1:#0f172a;
+    --bg2:#1e293b;
+    --accent1:#3b82f6;
+    --accent2:#9333ea;
+    --card:rgba(255,255,255,0.05);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+
+body{
+    background:linear-gradient(135deg,var(--bg1),var(--bg2));
+    color:white;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 60px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+}
+
+nav a:hover{color:var(--accent1);}
+
+.container{
+    max-width:1100px;
+    margin:50px auto;
+    padding:20px;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:var(--card);
+    padding:20px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:8px 15px;
+    border-radius:20px;
+    background:linear-gradient(to right,var(--accent1),var(--accent2));
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div>IAN CASUL</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cv.html">Curriculum Vitae</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+<h2 style="margin-bottom:25px;">My Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+    <img src="images/logotalento.png" alt="Project 1">
+    <h3>Talento</h3>
+<p>An Online Talent Booking Management System</p>
+    <a href="https://drive.google.com/file/d/15nBZLttl2d7bzXZRlZTUsUFVLXhRfzGL/view" 
+       target="_blank" 
+       class="btn">
+       View Project
+    </a>
+</div>
+
+<div class="card">
+<img src="images/exodia.png" alt="Project 3">
+<h3>Exodia</h3>
+<p>Confidential Project</p>
+<a href="#" class="btn">View Project</a>
+</div>
+
+<div class="card">
+<img src="project3.jpg" alt="Project 3">
+<h3>Project Title 3</h3>
+<p>Short description of your project.</p>
+<a href="#" class="btn">View Project</a>
+</div>
+
+</div>
+
+<div class="container">
+<h2 style="margin-bottom:25px;">My Hobbies</h2>
+
+<div class="projects">
+
+<div class="card">
+    <img src="images/basketball.jpg" alt="Project 1">
+    <h3>Basketball</h3>
+</div>
+<div class="card">
+    <img src="images/motorcycle.jpg" alt="Project 1">
+    <h3>Motorcycle</h3>
+</div>
+<div class="card">
+    <img src="images/games.jpg" alt="Project 1">
+    <h3>Online Games</h3>
+</div>
+<div class="card">
+    <img src="images/eating.jpg" alt="Project 1">
+    <h3>Eating</h3>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
